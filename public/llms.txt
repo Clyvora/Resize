@@ -1,0 +1,17 @@
+# Clyvora Resize
+
+> Clyvora Resize resizes, compresses and converts one PNG, JPEG or WebP image at a time in the browser, without an image-upload backend.
+
+## What you can do
+
+Choose a local image, set the output width and height, keep its aspect ratio if desired, and choose a PNG, JPEG or WebP output. Adjust compression quality for lossy output and download the result. Browser encoders may produce different sizes for the same quality setting; EXIF and other source metadata are not preserved. JPEG uses a white background for transparent source pixels.
+
+## Limits and privacy
+
+Input is limited to 25 MiB, 12,000 pixels on either side and 40 megapixels. Output is limited to 8,192 pixels on either side and 32 megapixels. Large images can also be rejected by working-memory limits. The browser decodes and transforms the image on the user's device. Batch processing is not supported.
+
+## Official links
+
+- [Open Resize](https://www.resize.clyvora.tech/): Browser image resizer and converter.
+- [Resize documentation](https://github.com/Clyvora/Resize#readme): Technical limits, supported formats and tests.
+- [Clyvora](https://www.clyvora.tech/): Other public tools.
